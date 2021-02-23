@@ -1,1 +1,3 @@
-SIDEBAR
+* item
+* item
+* item
